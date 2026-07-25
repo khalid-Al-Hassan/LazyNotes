@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎙️ Voice to PDF Notes"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnMic"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="🎤 Please press here for speaking"
+        android:textSize="18sp"
+        android:backgroundTint="#4CAF50" />
+
+    <EditText
+        android:id="@+id/etConvertedText"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:hint="Your speech will store here..."
+        android:gravity="top|start"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/editbox_background"
+        android:inputType="textMultiLine" />
+
+    <Button
+        android:id="@+id/btnCreatePdf"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="📄 create pdf file"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#2196F3" />
+
+</LinearLayout>
